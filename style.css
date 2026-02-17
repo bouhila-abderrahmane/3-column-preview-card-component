@@ -1,0 +1,167 @@
+body{
+    background-color: hsl(0, 0%, 95%);
+    height:100vh;
+    margin:0;
+    font-size:15px;
+}
+.first .link:hover{
+    background-color:hsl(31, 77%, 52%);
+    cursor: pointer;
+    border:solid hsl(0, 0%, 95%)
+    
+}
+.second .link:hover{
+    background-color:hsl(184, 100%, 22%);
+    cursor: pointer;
+    border:solid hsl(0, 0%, 95%);
+}
+.third .link:hover{
+    background-color:hsl(179, 100%, 13%) ;
+    cursor: pointer;
+    border:solid white;
+}
+.link:hover a{
+    color :hsl(0, 0%, 95%)
+}
+a{
+    opacity: .9;
+}
+h2{
+        color:hsl(0, 0%, 95%)
+}
+p{
+        color:hsla(0, 0%, 100%, 0.75)
+}
+a{
+        text-decoration: none;
+}
+.first a{
+    color:hsl(31, 77%, 52%);
+   }
+.second a{
+    color:hsl(184, 100%, 22%);
+   }
+.third a{
+    color:hsl(179, 100%, 13%) ;
+   }
+p{
+    opacity: .9;
+}
+@media(max-width:778px){
+  
+    .main{
+        border-radius: 10px;
+        margin:50px auto;
+        width:80%;
+        height:auto;
+        display:flex;
+        flex-flow: column;
+        grid-template-rows: 1fr 1fr 1fr;
+        align-items: center;
+    }
+    .link{
+        
+        background-color: hsl(0, 0%, 95%);
+        width:70%;
+        height:40px;
+        border-radius:40px;
+        display:flex;
+        justify-content: center;
+        align-items:center ;
+    }
+    .content{
+
+        padding:20px;
+    }
+    .first{
+        display: flex;
+        flex-flow: column;
+        justify-content: center;
+        align-items: center;
+        background-color:hsl(31, 77%, 52%);
+        border-radius: 10px 10px 0 0;
+        width:100%;
+        padding:20px;
+
+        
+    }
+    .second{
+        display: flex;
+        flex-flow: column;
+        justify-content: center;
+        align-items: center;
+        background-color:hsl(184, 100%, 22%);
+        width:100%;
+        padding:20px;
+    }
+    .third{
+        display: flex;
+        flex-flow: column;
+        justify-content: center;
+        align-items: center;
+        background-color:hsl(179, 100%, 13%) ;
+        border-radius: 0 0 10px 10px;
+        width:100%;
+        padding:20px;
+          
+    }
+    img{
+        width:35%;
+    }
+}
+@media(min-width:779px) and (max-width:1440px){
+    body{
+        height:100vh;
+        margin:0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-flow: wrap;
+    }
+    .main{
+        width:80%;
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        border-radius: 5px;
+        height:fit-content;
+    }
+    .first{
+       display:flex;
+       flex-flow: column ;
+       justify-content: space-evenly;
+       background-color: hsl(31, 77%, 52%);
+       padding:40px;
+       border-radius: 5px 0 0 5px;
+    }
+    .second{
+        background-color:hsl(184, 100%, 22%) ;
+        padding:40px;
+        display:flex;
+        flex-flow: column ;
+        justify-content: space-evenly;
+    }
+    .third{
+        background-color:hsl(179, 100%, 13%)  ;
+        border-radius: 0 5px 5px 0;
+        padding:40px;
+        display:flex;
+        flex-flow: column ;
+        justify-content: space-evenly;
+    }
+   .link{
+    background-color:hsl(0, 0%, 95%); 
+    border-radius:70px;
+    width:50%;
+    height:35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 60px;
+   }
+   .par{
+    height:50%;
+    margin:auto;
+    text-wrap: wrap;
+   }
+
+}
